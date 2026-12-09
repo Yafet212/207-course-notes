@@ -48,8 +48,8 @@ public class Point {
   public String toString() {
     // TODO
 
+    return "(" + this.x + ", " + this.y + ")";
 
-    return "(" + this.x + "," + this.y +" )";
   }
 
   /**
